@@ -1,3 +1,5 @@
+![Overview](https://github.com/takjn/presenstick/raw/master/pictures/prototype_overview.JPG)
+
 # はじめに
 ブレッドボードを使ったプロトタイプの手順です。ハンダ付けも一部必要です。  
 実際の作品とは以下の点が異なります。
@@ -8,8 +10,9 @@
 
 # 部品表
 OLEDを除き、秋月電子通商で購入できます。  
-タクトスイッチは2本足のお好きなスイッチを選んでください。
-ジャンパーワイヤ、ジャンパーコードは写真を参考に必要な本数、個数、長さを確認してください。ジャンパーコードは長めのものも必要です。
+タクトスイッチは2本足のお好きなスイッチを選んでください。  
+ジャンパーワイヤ、ジャンパーコードは写真を参考に必要な本数、個数、長さを確認してください。  
+ジャンパーコードは長めのものも必要です。
 
 ## 必須部品
 |パーツ	                                               　　　|通販コード |数量|
@@ -43,15 +46,21 @@ OLEDを除き、秋月電子通商で購入できます。
 一度に実装すると万が一動作しなかったときに原因が切り分けできないため、実装と動作確認を繰り返しながら進めます。
 
 ## GR-CITRUSの準備
-GR-CITRUSのJP2に、ジャンパーピンをハンダ付けします。
+![0_GR-CITRUS](https://github.com/takjn/presenstick/raw/master/pictures/prototype_0_GR-CITRUS.JPG)
+
+GR-CITRUSのJP2に、ジャンパーピンをハンダ付けします。  
 写真では高さを抑えるために90度足を折り曲げて取り付けていますが、そのまま取り付けても構いません。
 
 ## Bluetoothの準備
-写真を参考にRN42モジュールから必要な配線を引き出してピンヘッダとハンダ付けしブレッドボードと繋げられるようにしてください。
+![1_RN42](https://github.com/takjn/presenstick/raw/master/pictures/prototype_1_RN42.JPG)
+
+写真を参考にRN42モジュールから必要な配線を引き出してピンヘッダとハンダ付けしブレッドボードと繋げられるようにしてください。  
 必要なのは、1ピン(赤線：3.3v)、2ピン(白線:TX)、3ピン(青線:RX)、10ピン（黒線:GND）の4本です。  
 写真に写っている黄色の線は今回は利用しません。無視してください。
 
 ## GR-CITRUSとBluetoothの接続
+![2_GR-CITRUS](https://github.com/takjn/presenstick/raw/master/pictures/prototype_2_GR-CITRUS.JPG)
+
 写真を参考にGR-CITRUSとBluetoothを配置してください。
 
 * GR-CITRUSのGNDをブレッドボードの「-」へ、3.3Vをブレッドボードの「+」へつなぎます。
@@ -66,7 +75,9 @@ GR-CITRUSのJP2に、ジャンパーピンをハンダ付けします。
 * Rubicを起動し、firmware/rn42setupフォルダを開きます。
 * Rubicから「実行」します。
 
-正常終了するとRubicのコンソールに以下のようなログが表示されます。「AOK」が表示されたことを確認してください。終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
+正常終了するとRubicのコンソールに以下のようなログが表示されます。  
+「AOK」が表示されたことを確認してください。  
+終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
 ```
 main.rb をビルドしています...成功しました
@@ -94,6 +105,9 @@ SETUP done
 ```
 
 ## OLEDの接続
+![3_OLED](https://github.com/takjn/presenstick/raw/master/pictures/prototype_3_OLED.JPG)
+![4_OLED](https://github.com/takjn/presenstick/raw/master/pictures/prototype_4_OLED.JPG)
+
 写真を参考にOLEDを配置してください。
 
 * OLEDのGNDをブレッドボードの「-」へ、VDDをブレッドボードの「+」へつなぎます。
@@ -102,7 +116,7 @@ SETUP done
 
 
 ## GR-CITRUSへのファームウェアの書き込み
-PRESENStickではカスタマイズしたmrubyファームウェアを利用します。
+PRESENStickではカスタマイズしたmrubyファームウェアを利用します。  
 以下の手順でGR-CITRUSへファームウェアを書き込んでください。
 
 * GR-CITRUSのJP2にジャンパーピンが刺さっていないことを確認してください。
@@ -121,7 +135,9 @@ PRESENStickのプログラムを書き込みます。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
 **注意事項**
-2016/11/8現在、Rubic Ver.0.9.1からの転送時に転送に失敗しました、と表示されます。実際には書き込みが完了しているため、Rubicの問題と思われますが調査中です。気になる方はRubicを使わずに他の方法でGR-CITRUSへプログラムを転送してください。
+2016/11/8現在、Rubic Ver.0.9.1からの転送時に転送に失敗しました、と表示されます。  
+実際には書き込みが完了しているため、Rubicの問題と思われますが調査中です。  
+気になる方はRubicを使わずに他の方法でGR-CITRUSへプログラムを転送してください。
 
 ## 動作確認
 以下の手順でここまでの作業の動作確認を行ってください。  
@@ -133,6 +149,9 @@ PRESENStickのプログラムを書き込みます。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
 ## タクトスイッチの接続
+![5_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_5_button.JPG)
+![6_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_6_button.JPG)
+
 写真を参考にタクトスイッチを3つ配置してください。
 
 * タクトスイッチを3つ並べて配置します。
@@ -150,6 +169,9 @@ PRESENStickのプログラムを書き込みます。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
 ## ブザーの接続
+![7_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_7_buzzer.JPG)
+![8_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_8_buzzer.JPG)
+
 写真を参考にブザーを配置してください。
 
 * ブザーの「-」をブレッドボードの「-」へつなぎます。
@@ -165,6 +187,9 @@ PRESENStickのプログラムを書き込みます。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
 ## 振動モーターの接続
+![9_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_9_motor.JPG)
+![10_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_10_motor.JPG)
+
 写真を参考に抵抗、振動モーター、FETを配置してください。
 
 * FETの3ピン（右側）をブレッドボードの「-」へつなぎます。
