@@ -135,18 +135,20 @@ PRESENStickのプログラムを書き込みます。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
 **注意事項**
+
 2016/11/8現在、Rubic Ver.0.9.1からの転送時に転送に失敗しました、と表示されます。  
 実際には書き込みが完了しているため、Rubicの問題と思われますが調査中です。  
 気になる方はRubicを使わずに他の方法でGR-CITRUSへプログラムを転送してください。
 
 ## 動作確認
-以下の手順でここまでの作業の動作確認を行ってください。  
+以下の手順でここまでの動作確認を行ってください。  
 
 * GR-CITRUSのJP2にジャンパーピンを刺してください。
 * GR-CITRUSとUSB電源をUSBケーブルで接続します。
 * OLEDにPRESENStickメニュー画面が表示されることを確認してください。
 * PCでBluetooth設定画面を開いてください。デバイスの検索を行い、「PRESENStick」がキーボードデバイスとして認識されることを確認してください。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
+
 
 ## タクトスイッチの接続
 ![5_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_5_button.JPG)
@@ -168,6 +170,7 @@ PRESENStickのプログラムを書き込みます。
 * 各スイッチを押して、メニュー項目の選択、決定ができることを確認してください。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
 
+
 ## ブザーの接続
 ![7_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_7_buzzer.JPG)
 ![8_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_8_buzzer.JPG)
@@ -182,9 +185,10 @@ PRESENStickのプログラムを書き込みます。
 * GR-CITRUSのJP2にジャンパーピンが刺さっていることを確認してください。
 * GR-CITRUSとUSB電源をUSBケーブルで接続します。
 * OLEDにPRESENStickメニュー画面が表示されることを確認してください。
-* スイッチを押して「PRESENTATION STATUS」を選択し、決定してください。
+* スイッチを押して「PRESENTATION START」を選択し、決定してください。
 * 「PRESENTATION MODE」で、次のページへ移動する5秒前にブザーがなることを確認してください。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
+
 
 ## 振動モーターの接続
 ![9_button](https://github.com/takjn/presenstick/raw/master/pictures/prototype_9_motor.JPG)
@@ -206,6 +210,7 @@ PRESENStickのプログラムを書き込みます。
 * スイッチを押して「PRESENTATION STATUS」を選択し、決定してください。
 * 「PRESENTATION MODE」で、次のページへ移動する5秒前に振動することを確認してください。
 * 終了後は、USBケーブルを抜いてGR-CITRUSの電源を切ってください。
+
 
 # 注意事項
 
